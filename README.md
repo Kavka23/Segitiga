@@ -89,7 +89,7 @@ Output:
 Bukan Segitiga
 
 
-## Cara Menjalankan Program
+### Cara Menjalankan Program
 
 1. Buka file program di Python atau Jupyter Notebook
 2. Jalankan program
@@ -98,7 +98,3 @@ Bukan Segitiga
 5. Hasil akan ditampilkan di layar
 
 
-* Nama: (Isi dengan nama kamu)
-* Kelas / NIM: (Opsional)
-
----
